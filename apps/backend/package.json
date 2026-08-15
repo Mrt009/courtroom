@@ -1,0 +1,10 @@
+{
+  "name": "@repo/backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": ".venv\\Scripts\\python manage.py runserver 0.0.0.0:8000",
+    "start": ".venv\\Scripts\\daphne -b 0.0.0.0 -p 8000 myproject.asgi:application",
+    "lint": ".venv\\Scripts\\ruff check ."
+  }
+}
